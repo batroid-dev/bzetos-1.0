@@ -41,15 +41,15 @@ Write it to a USB stick (8 GB+) with Rufus (DD mode), balenaEtcher or `dd`.
 | | Minimum | Recommended |
 | :--- | :--- | :--- |
 | CPU | 64-bit (amd64), 2 cores | 4+ cores |
-| RAM | 4 GB | 8 GB+ |
-| Disk | 30 GB | 64 GB+ SSD |
+| RAM | 750MB | 3 GB+ |
+| Disk | 12 GB | 36 GB+ SSD |
 | Firmware | UEFI or Legacy BIOS | UEFI |
 
 ## System Architecture
 
 | Component | Technology / Stack |
 | :--- | :--- |
-| **Base Distribution** | Debian 13 Trixie (`.deb` / `apt`) |
+| **Base Distribution** | Debian (`.deb` / `apt`) |
 | **Kernel** | Linux 6.12 LTS |
 | **Desktop Environment** | KDE Plasma 6 |
 | **System Apps** | Python 3, PyQt6 |
